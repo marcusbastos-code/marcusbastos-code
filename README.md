@@ -10,7 +10,7 @@ Me chamo Marcus Bastos, tenho 23 anos e moro em Teresina - PI. Atualmente curso 
  
 #
 
-<img align="right" alt="" height="190px" src="./src/gif-readme.gif">
+<img align="right" alt="" height="190px" src="./src/gif-readme2.gif">
 
 <h3 align="left">Connect with me!</h3>
 
